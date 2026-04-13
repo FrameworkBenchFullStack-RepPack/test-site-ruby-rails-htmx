@@ -1,4 +1,4 @@
-# Test Site: Ruby on Rails + Hotwire
+# Test Site: Ruby on Rails + HTMX
 
 Requires:
 

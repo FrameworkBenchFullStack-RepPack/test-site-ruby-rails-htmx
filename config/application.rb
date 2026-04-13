@@ -9,7 +9,7 @@ Bundler.require(*Rails.groups)
 # List configuration
 require_relative "list"
 
-module TestSiteRubyRailsHotwire
+module TestSiteRubyRailsHTMX
   class Application < Rails::Application
     # Initialize configuration defaults for originally generated Rails version.
     config.load_defaults 8.1
