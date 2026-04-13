@@ -1,0 +1,13 @@
+<% content_for :head do %>
+  <%= stylesheet_link_tag "live" %>
+<% end %>
+
+<table id="live-data" hx-ext="ws" ws-connect="/cable">
+  <tbody>
+    <tr hx-ext="sse" sse-connect="/api/live">
+      <td sse-swap="data-1"></td>
+      <td sse-swap="data-2"></td>
+      <td sse-swap="data-3"></td>
+    </tr>
+  </tbody>
+</table>
